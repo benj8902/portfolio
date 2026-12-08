@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Hanken_Grotesk, IBM_Plex_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
+import { site } from "@/lib/content";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -23,10 +24,8 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const siteUrl = "https://benjacobs.dev";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(site.url),
   title: {
     default: "Ben Jacobs — Software Developer, QA & AI Automation",
     template: "%s — Ben Jacobs",
@@ -46,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ben Jacobs — Software Developer, QA & AI Automation",
     description: "I build and test AI-powered tools, and I prove they work.",
-    url: siteUrl,
+    url: site.url,
     siteName: "Ben Jacobs",
     images: ["/opengraph-image"],
     locale: "en_US",
@@ -57,9 +56,6 @@ export const metadata: Metadata = {
     title: "Ben Jacobs — Software Developer, QA & AI Automation",
     description: "I build and test AI-powered tools, and I prove they work.",
     images: ["/opengraph-image"],
-  },
-  icons: {
-    icon: "/favicon.ico",
   },
 };
 
@@ -74,7 +70,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <a
             href="#main"
-            className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-accent focus:px-4 focus:py-2 focus:text-bg"
+            className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-accent focus:px-4 focus:py-2 focus:text-on-accent"
           >
             Skip to content
           </a>

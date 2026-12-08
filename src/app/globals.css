@@ -6,6 +6,7 @@
   --color-text: #15191c;
   --color-text-muted: #4a5257;
   --color-accent: #b5761e;
+  --color-on-accent: #15191c;
   --color-pass: #1f8f5f;
   --color-border: #ded7c7;
   --color-ring: #b5761e;
@@ -17,6 +18,7 @@
   --color-text: #edeae3;
   --color-text-muted: #9aa3ab;
   --color-accent: #f2a33c;
+  --color-on-accent: #15191c;
   --color-pass: #5ee6a5;
   --color-border: #2a3138;
   --color-ring: #f2a33c;
@@ -28,6 +30,7 @@
   --color-text: var(--color-text);
   --color-text-muted: var(--color-text-muted);
   --color-accent: var(--color-accent);
+  --color-on-accent: var(--color-on-accent);
   --color-pass: var(--color-pass);
   --color-border: var(--color-border);
   --color-ring: var(--color-ring);
@@ -57,7 +60,7 @@ body {
 
 ::selection {
   background: var(--color-accent);
-  color: var(--color-bg);
+  color: var(--color-on-accent);
 }
 
 :focus-visible {

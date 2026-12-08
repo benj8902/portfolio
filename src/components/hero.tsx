@@ -26,7 +26,7 @@ export function Hero() {
           <div className="mt-9 flex flex-wrap items-center gap-4">
             <a
               href="#frontdesk-ai"
-              className="rounded-full bg-accent px-6 py-3 text-sm font-medium text-bg transition-opacity hover:opacity-90"
+              className="rounded-full bg-accent px-6 py-3 text-sm font-medium text-on-accent transition-opacity hover:opacity-90"
             >
               See FrontDesk AI
             </a>

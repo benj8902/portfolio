@@ -41,7 +41,7 @@ export default function FrontdeskCaseStudyPage() {
               href={frontdeskAI.demoHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-accent px-6 py-3 text-sm font-medium text-bg transition-opacity hover:opacity-90"
+              className="rounded-full bg-accent px-6 py-3 text-sm font-medium text-on-accent transition-opacity hover:opacity-90"
             >
               Live demo
             </a>
@@ -106,7 +106,7 @@ export default function FrontdeskCaseStudyPage() {
               href={frontdeskAI.demoHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-accent px-6 py-3 text-sm font-medium text-bg transition-opacity hover:opacity-90"
+              className="rounded-full bg-accent px-6 py-3 text-sm font-medium text-on-accent transition-opacity hover:opacity-90"
             >
               Live demo
             </a>
