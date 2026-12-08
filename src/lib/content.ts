@@ -1,7 +1,6 @@
 export const site = {
   name: "Ben Jacobs",
-  // PLACEHOLDER: update once the real production domain is known (custom domain or *.vercel.app).
-  url: "https://benjacobs.dev",
+  url: "https://ben-jacobs-dev.vercel.app",
   role: "Software Developer · QA / Test Automation · AI Automation",
   tagline: "I build and test AI-powered tools, and I prove they work.",
   location: "Clearwater, FL",
